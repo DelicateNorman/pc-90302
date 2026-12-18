@@ -1,0 +1,5 @@
+Marginal REE comparator through 3 copies: 0.2516291674 per copy
+Integer entropy comparisons: 36898 including 480 equalities
+Ordered-subset averages: 84 plus 7 phase equality checks
+Asymmetric example: 0.750000000 < 0.771553303 < 0.811278124
+24 complete conditional channels; LU control 0.750000
